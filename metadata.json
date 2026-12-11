@@ -1,0 +1,6 @@
+{
+  "name": "Folia — Houseplant Identifier & Care Journal",
+  "description": "Upload a leaf or pot photo to identify houseplants, diagnose plant health, generate tailored light and watering schedules, and track care history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
